@@ -4871,3 +4871,421 @@ p {
     padding: 9px 8px;
   }
 }
+
+/* =========================================================
+   响应式：平板与 PC 版
+   ========================================================= */
+
+/* ---------- 平板 / 小尺寸窗口（≥768px） ---------- */
+@media (min-width: 768px) {
+  .app-shell {
+    max-width: 760px;
+    box-shadow: 0 0 80px rgba(45, 34, 18, 0.16);
+  }
+
+  .page {
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+
+  .app-shell.has-nav .page {
+    padding-bottom: 112px;
+  }
+
+  .bottom-nav,
+  .confirm-bar,
+  .detail-actions {
+    max-width: 760px;
+  }
+
+  .closet-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .sheet-panel {
+    max-width: 600px;
+  }
+
+  .sheet-panel--tall {
+    max-width: 640px;
+  }
+
+  .upload-zone {
+    padding: 32px 24px 28px;
+  }
+
+  .capture-buttons {
+    gap: 14px;
+  }
+
+  .capture-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    align-items: start;
+  }
+
+  .tips-card {
+    padding: 18px 22px;
+  }
+
+  .looks-list {
+    gap: 18px;
+  }
+}
+
+/* ---------- PC 宽屏（≥1100px） ---------- */
+@media (min-width: 1100px) {
+  .app-shell {
+    max-width: 1280px;
+    box-shadow: 0 0 90px rgba(45, 34, 18, 0.16);
+  }
+
+  .page {
+    padding: 0 44px 56px;
+  }
+
+  .app-shell.has-nav .page {
+    padding: 0 44px 56px 140px;
+  }
+
+  /* 底部导航改为左侧悬浮导航栏 */
+  .bottom-nav {
+    left: max(22px, calc(50vw - 640px + 26px));
+    top: 50%;
+    bottom: auto;
+    transform: translateY(-50%);
+    width: 86px;
+    max-width: 86px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+    padding: 14px 8px;
+    border: 1px solid var(--line);
+    border-radius: 28px;
+    background: rgba(255, 253, 248, 0.92);
+    box-shadow: 0 18px 44px rgba(48, 36, 20, 0.14);
+  }
+
+  .nav-item {
+    gap: 4px;
+    padding: 10px 0 8px;
+    border-radius: 18px;
+    font-size: 11.5px;
+    transition:
+      background 0.18s ease,
+      color 0.18s ease;
+  }
+
+  .nav-item:hover {
+    background: rgba(47, 93, 80, 0.07);
+  }
+
+  .nav-item.is-active {
+    background: var(--jade-soft);
+  }
+
+  .nav-item.is-active .nav-item__icon {
+    background: transparent;
+  }
+
+  .nav-item--center .nav-item__icon--center {
+    width: 46px;
+    height: 46px;
+    margin-top: 0;
+    margin-bottom: 2px;
+    border-width: 0;
+  }
+
+  .nav-item--center.is-active {
+    background: var(--clay-soft);
+    color: var(--clay);
+  }
+
+  /* 底部弹层改为居中对话框 */
+  .sheet-panel {
+    top: 50%;
+    bottom: auto;
+    transform: translate(-50%, -50%);
+    width: min(560px, calc(100vw - 64px));
+    max-width: 560px;
+    max-height: 84dvh;
+    border-radius: 26px;
+    box-shadow: 0 30px 70px rgba(20, 14, 8, 0.32);
+    animation: dialogIn 0.24s cubic-bezier(0.22, 0.9, 0.28, 1) both;
+  }
+
+  .sheet-panel--tall {
+    width: min(660px, calc(100vw - 64px));
+    max-width: 660px;
+    height: min(760px, 84dvh);
+    max-height: 84dvh;
+  }
+
+  .sheet-handle {
+    display: none;
+  }
+
+  .sheet-header {
+    padding: 18px 22px 10px;
+  }
+
+  .sheet-body {
+    padding: 4px 22px 18px;
+  }
+
+  .sheet-footer {
+    padding: 12px 22px 14px;
+  }
+
+  .toast-viewport {
+    top: 18px;
+  }
+
+  /* 今日穿搭：左侧日期与配色 + 右侧推荐方案 */
+  .today-content {
+    display: grid;
+    grid-template-columns: 380px minmax(0, 1fr);
+    gap: 26px;
+    align-items: start;
+  }
+
+  .today-side,
+  .today-main {
+    min-width: 0;
+  }
+
+  .today-side .rules-card,
+  .today-side .missing-card {
+    margin-top: 16px;
+  }
+
+  .today-main > :first-child {
+    margin-top: 0;
+  }
+
+  .today-side .day-hero__inner {
+    padding: 20px 20px 18px;
+  }
+
+  .today-side .day-hero__watermark {
+    font-size: 176px;
+    right: -16px;
+    top: -20px;
+  }
+
+  .outfit-card {
+    padding: 18px 18px 13px;
+  }
+
+  /* 拍照录入：居中宽版 */
+  .capture-page {
+    max-width: 988px;
+    margin: 0 auto;
+  }
+
+  .capture-page .upload-zone {
+    padding: 40px 32px 34px;
+  }
+
+  .capture-buttons {
+    max-width: 560px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* 识别确认：左侧图片与摘要 + 右侧表单 */
+  .confirm-page {
+    max-width: 1168px;
+    margin: 0 auto;
+  }
+
+  .confirm-content {
+    display: grid;
+    grid-template-columns: minmax(0, 400px) minmax(0, 1fr);
+    gap: 28px;
+    align-items: start;
+  }
+
+  .confirm-media {
+    position: sticky;
+    top: 24px;
+    min-width: 0;
+  }
+
+  .confirm-summary {
+    margin-top: 14px;
+  }
+
+  .confirm-content > .clothing-form {
+    margin-top: 0;
+  }
+
+  .confirm-page .confirm-bar,
+  .detail-page .detail-actions {
+    max-width: 1080px;
+    padding: 12px 20px 14px;
+    border: 1px solid var(--line);
+    border-bottom: none;
+    border-radius: 24px 24px 0 0;
+    box-shadow: 0 -12px 34px rgba(45, 34, 18, 0.1);
+  }
+
+  /* 衣柜 */
+  .wardrobe-page .search-row {
+    max-width: 560px;
+    margin-top: 16px;
+  }
+
+  .wardrobe-summary {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    align-items: center;
+    column-gap: 26px;
+    padding: 18px 22px;
+  }
+
+  .summary-elements {
+    margin-top: 0;
+    padding-top: 0;
+    padding-left: 26px;
+    border-top: none;
+    border-left: 1px dashed var(--line);
+  }
+
+  .quick-chips {
+    flex-wrap: wrap;
+    margin: 14px 0 0;
+    padding: 2px 0 4px;
+    overflow: visible;
+  }
+
+  .closet-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  /* 衣服详情 / 编辑：左图右信息 */
+  .detail-page {
+    max-width: 1168px;
+    margin: 0 auto;
+  }
+
+  .detail-content {
+    display: grid;
+    grid-template-columns: minmax(0, 420px) minmax(0, 1fr);
+    gap: 32px;
+    align-items: start;
+  }
+
+  .detail-media {
+    position: sticky;
+    top: 24px;
+    min-width: 0;
+  }
+
+  .detail-photo {
+    max-height: none;
+  }
+
+  .detail-info {
+    min-width: 0;
+  }
+
+  .detail-title {
+    padding-top: 0;
+  }
+
+  .detail-edit {
+    display: grid;
+    grid-template-columns: 380px minmax(0, 1fr);
+    gap: 28px;
+    align-items: start;
+  }
+
+  .edit-photo {
+    height: auto;
+    aspect-ratio: 4 / 5;
+    position: sticky;
+    top: 24px;
+  }
+
+  .detail-edit > .clothing-form {
+    margin-top: 0;
+  }
+
+  /* 我的：左侧资料卡 + 右侧内容卡 */
+  .profile-page .me-header {
+    padding-top: 26px;
+  }
+
+  .profile-layout {
+    display: grid;
+    grid-template-columns: 360px minmax(0, 1fr);
+    gap: 26px;
+    align-items: start;
+  }
+
+  .profile-col {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 0;
+  }
+
+  .profile-col--side {
+    position: sticky;
+    top: 24px;
+  }
+
+  .profile-col > .me-menu,
+  .profile-col > .me-card,
+  .profile-col > .about-card {
+    margin-top: 0;
+  }
+
+  /* 日期五行管理：居中单栏 */
+  .dates-page {
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  .date-row {
+    grid-template-columns: 92px minmax(0, 1fr) auto auto 18px;
+    padding: 12px 14px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .closet-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+/* ---------- PC 鼠标悬停反馈 ---------- */
+@media (hover: hover) and (min-width: 1100px) {
+  .closet-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 30px rgba(58, 44, 24, 0.1);
+  }
+
+  .outfit-card:hover {
+    box-shadow: 0 14px 34px rgba(58, 44, 24, 0.09);
+  }
+
+  .text-btn:hover,
+  .topbar-link:hover {
+    color: var(--jade);
+  }
+
+  .icon-btn:hover {
+    background: var(--paper-deep);
+  }
+
+  .btn:hover:not(:disabled) {
+    filter: brightness(1.03);
+  }
+}

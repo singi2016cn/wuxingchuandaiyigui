@@ -188,6 +188,7 @@ export function ConfirmPage() {
       {!loading && draft && form && (
         <>
           <div className="confirm-content">
+            <div className="confirm-media">
             <section className="confirm-photo">
               <ClothingImage
                 src={draft.image_url}
@@ -234,6 +235,7 @@ export function ConfirmPage() {
                 </p>
               )}
             </section>
+            </div>
 
             <ClothingForm value={form} onChange={setForm} errors={errors} />
           </div>

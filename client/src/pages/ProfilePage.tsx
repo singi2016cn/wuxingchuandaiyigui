@@ -156,6 +156,8 @@ export function ProfilePage() {
         <h1 className="page-title">我的</h1>
       </header>
 
+      <div className="profile-layout">
+      <div className="profile-col profile-col--side">
       <section className="profile-card">
         <div className="profile-card__top">
           <div className="profile-avatar" aria-hidden="true">
@@ -210,7 +212,9 @@ export function ProfilePage() {
           </span>
         </div>
       </section>
+      </div>
 
+      <div className="profile-col profile-col--main">
       <section className="me-card card">
         <div className="me-card__head">
           <div className="me-card__title">
@@ -330,6 +334,8 @@ export function ProfilePage() {
           <li>识别结果始终可人工修改，只提示缺少的部位与颜色，不做购买推荐。</li>
         </ul>
       </section>
+      </div>
+      </div>
 
       <p className="me-footer">让每天的衣橱，顺着五行的节奏。</p>
 

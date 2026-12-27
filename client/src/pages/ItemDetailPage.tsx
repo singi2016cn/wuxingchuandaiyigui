@@ -197,6 +197,7 @@ export function ItemDetailPage() {
       />
 
       <div className="detail-content">
+        <div className="detail-media">
         <section className="detail-photo" style={elementVars(config, item.element)}>
           <ClothingImage
             src={item.image_url}
@@ -214,7 +215,9 @@ export function ItemDetailPage() {
             {item.element_name}系
           </span>
         </section>
+        </div>
 
+        <div className="detail-info">
         <section className="detail-title">
           <p className="eyebrow">ITEM · {item.id}</p>
           <h1>{item.name}</h1>
@@ -297,6 +300,7 @@ export function ItemDetailPage() {
         {item.status === '停用' && (
           <p className="detail-paused-tip">这件衣服已停用，不会参与每日穿搭推荐。需要时点击下方「恢复可用」。</p>
         )}
+        </div>
       </div>
 
       <div className="detail-actions">

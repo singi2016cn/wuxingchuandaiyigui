@@ -173,6 +173,7 @@ export function TodayPage() {
 
       {data && (
         <div className={`today-content ${loading ? 'is-refreshing' : ''}`}>
+          <div className="today-side">
           <section className="day-hero" style={elementVars(config, data.element)} data-element={data.element}>
             <span className="day-hero__watermark" aria-hidden="true">
               {data.element_name}
@@ -287,7 +288,9 @@ export function TodayPage() {
               </div>
             </section>
           )}
+          </div>
 
+          <div className="today-main">
           {data.needs_weather ? (
             <section className="state-card weather-state">
               <div className="state-card__icon state-card__icon--sky">
@@ -373,6 +376,7 @@ export function TodayPage() {
               </p>
             </section>
           )}
+          </div>
         </div>
       )}
 
