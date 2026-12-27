@@ -1,0 +1,84 @@
+{
+  "groups": {
+    "top": { "name": "上衣", "order": 1 },
+    "bottom": { "name": "下装", "order": 2 },
+    "outerwear": { "name": "外套", "order": 3 },
+    "dress": { "name": "连衣裙", "order": 4 },
+    "inner": { "name": "内搭", "order": 5 },
+    "shoes": { "name": "鞋", "order": 6 },
+    "bag": { "name": "包", "order": 7 },
+    "accessory": { "name": "配饰", "order": 8 }
+  },
+  "group_order": ["top", "bottom", "outerwear", "dress", "inner", "shoes", "bag", "accessory"],
+  "body_parts": {
+    "inner": { "name": "内搭", "order": 1 },
+    "top": { "name": "上衣", "order": 2 },
+    "bottom": { "name": "下装", "order": 3 },
+    "outerwear": { "name": "外套", "order": 4 },
+    "dress": { "name": "连衣裙", "order": 5 },
+    "shoes": { "name": "鞋", "order": 6 },
+    "bag": { "name": "包", "order": 7 },
+    "accessory": { "name": "配饰", "order": 8 }
+  },
+  "body_part_order": ["inner", "top", "bottom", "outerwear", "dress", "shoes", "bag", "accessory"],
+  "sub_category_order": [
+    "T恤", "衬衫", "针织衫", "针织开衫", "毛衣", "卫衣", "打底衫",
+    "牛仔裤", "休闲裤", "阔腿裤", "鲨鱼裤", "半身裙", "长裙",
+    "大衣", "羽绒服", "棉服", "西装", "风衣", "毛绒外套",
+    "连衣裙", "套装裙",
+    "高领打底", "吊带", "背心",
+    "运动鞋", "短靴", "乐福鞋", "高跟鞋",
+    "手提包", "斜挎包", "托特包", "双肩包",
+    "围巾", "帽子", "项链", "耳环", "腰带"
+  ],
+  "sub_categories": {
+    "T恤": { "group": "top", "body_part": "top", "material": "棉", "thickness": "薄", "temp": [20, 32], "seasons": ["夏"], "tags": ["休闲", "百搭"], "preview": "tshirt" },
+    "衬衫": { "group": "top", "body_part": "top", "material": "棉", "thickness": "薄", "temp": [16, 28], "seasons": ["春", "秋"], "tags": ["通勤", "极简"], "preview": "shirt" },
+    "针织衫": { "group": "top", "body_part": "top", "material": "针织", "thickness": "中等", "temp": [12, 22], "seasons": ["春", "秋"], "tags": ["温柔风", "通勤"], "preview": "sweater" },
+    "毛衣": { "group": "top", "body_part": "top", "material": "针织", "thickness": "厚", "temp": [5, 16], "seasons": ["秋", "冬"], "tags": ["保暖", "温柔风"], "preview": "sweater" },
+    "卫衣": { "group": "top", "body_part": "top", "material": "棉", "thickness": "中等", "temp": [8, 20], "seasons": ["春", "秋"], "tags": ["休闲", "运动"], "preview": "hoodie" },
+    "打底衫": { "group": "top", "body_part": "inner", "material": "棉", "thickness": "薄", "temp": [10, 22], "seasons": ["春", "秋", "冬"], "tags": ["通勤", "叠穿"], "preview": "inner" },
+
+    "牛仔裤": { "group": "bottom", "body_part": "bottom", "material": "牛仔", "thickness": "中等", "temp": [5, 24], "seasons": ["春", "秋", "冬"], "tags": ["休闲", "复古"], "preview": "jeans" },
+    "休闲裤": { "group": "bottom", "body_part": "bottom", "material": "棉", "thickness": "中等", "temp": [5, 24], "seasons": ["春", "秋", "冬"], "tags": ["休闲", "通勤"], "preview": "pants" },
+    "阔腿裤": { "group": "bottom", "body_part": "bottom", "material": "雪纺", "thickness": "薄", "temp": [15, 28], "seasons": ["春", "夏", "秋"], "tags": ["通勤", "显瘦"], "preview": "widepants" },
+    "鲨鱼裤": { "group": "bottom", "body_part": "bottom", "material": "涤纶", "thickness": "薄", "temp": [10, 24], "seasons": ["秋", "冬"], "tags": ["运动", "显瘦"], "preview": "leggings" },
+    "半身裙": { "group": "bottom", "body_part": "bottom", "material": "棉", "thickness": "薄", "temp": [16, 28], "seasons": ["春", "夏", "秋"], "tags": ["温柔风", "约会"], "preview": "skirt" },
+    "长裙": { "group": "bottom", "body_part": "bottom", "material": "雪纺", "thickness": "薄", "temp": [14, 27], "seasons": ["春", "夏", "秋"], "tags": ["温柔风", "度假"], "preview": "skirt" },
+
+    "大衣": { "group": "outerwear", "body_part": "outerwear", "material": "呢", "thickness": "厚", "temp": [-2, 12], "seasons": ["秋", "冬"], "tags": ["通勤", "优雅"], "preview": "coat" },
+    "羽绒服": { "group": "outerwear", "body_part": "outerwear", "material": "羽绒", "thickness": "厚", "temp": [-10, 8], "seasons": ["冬"], "tags": ["保暖", "休闲"], "preview": "down" },
+    "棉服": { "group": "outerwear", "body_part": "outerwear", "material": "棉", "thickness": "厚", "temp": [-5, 10], "seasons": ["冬"], "tags": ["保暖", "休闲"], "preview": "down" },
+    "西装": { "group": "outerwear", "body_part": "outerwear", "material": "呢", "thickness": "中等", "temp": [10, 22], "seasons": ["春", "秋"], "tags": ["通勤", "极简"], "preview": "suit" },
+    "风衣": { "group": "outerwear", "body_part": "outerwear", "material": "棉", "thickness": "中等", "temp": [6, 18], "seasons": ["春", "秋"], "tags": ["通勤", "复古"], "preview": "trench" },
+    "毛绒外套": { "group": "outerwear", "body_part": "outerwear", "material": "毛绒", "thickness": "厚", "temp": [-2, 12], "seasons": ["冬"], "tags": ["保暖", "温柔风"], "preview": "fuzzy" },
+    "针织开衫": { "group": "top", "body_part": "top", "material": "针织", "thickness": "中等", "temp": [8, 18], "seasons": ["春", "秋", "冬"], "tags": ["通勤", "温柔风", "叠穿"], "preview": "cardigan" },
+
+    "连衣裙": { "group": "dress", "body_part": "dress", "material": "雪纺", "thickness": "薄", "temp": [18, 30], "seasons": ["夏"], "tags": ["约会", "温柔风"], "preview": "dress" },
+    "套装裙": { "group": "dress", "body_part": "dress", "material": "涤纶", "thickness": "中等", "temp": [12, 24], "seasons": ["春", "秋"], "tags": ["通勤", "优雅"], "preview": "dress" },
+
+    "高领打底": { "group": "inner", "body_part": "inner", "material": "针织", "thickness": "中等", "temp": [2, 16], "seasons": ["秋", "冬"], "tags": ["保暖", "叠穿"], "preview": "turtleneck" },
+    "吊带": { "group": "inner", "body_part": "inner", "material": "棉", "thickness": "薄", "temp": [24, 35], "seasons": ["夏"], "tags": ["清凉", "叠穿"], "preview": "camisole" },
+    "背心": { "group": "inner", "body_part": "inner", "material": "棉", "thickness": "薄", "temp": [22, 32], "seasons": ["夏"], "tags": ["休闲", "运动"], "preview": "camisole" },
+
+    "运动鞋": { "group": "shoes", "body_part": "shoes", "material": "皮革", "thickness": "中等", "temp": [-5, 35], "seasons": ["春", "夏", "秋", "冬"], "tags": ["休闲", "运动"], "preview": "sneaker" },
+    "短靴": { "group": "shoes", "body_part": "shoes", "material": "皮革", "thickness": "厚", "temp": [-2, 18], "seasons": ["秋", "冬"], "tags": ["通勤", "复古"], "preview": "boot" },
+    "乐福鞋": { "group": "shoes", "body_part": "shoes", "material": "皮革", "thickness": "薄", "temp": [5, 25], "seasons": ["春", "秋"], "tags": ["通勤", "复古"], "preview": "loafer" },
+    "高跟鞋": { "group": "shoes", "body_part": "shoes", "material": "皮革", "thickness": "薄", "temp": [8, 28], "seasons": ["春", "夏", "秋"], "tags": ["约会", "优雅"], "preview": "heel" },
+
+    "手提包": { "group": "bag", "body_part": "bag", "material": "皮革", "thickness": "中等", "temp": [-5, 40], "seasons": ["春", "夏", "秋", "冬"], "tags": ["通勤", "优雅"], "preview": "handbag" },
+    "斜挎包": { "group": "bag", "body_part": "bag", "material": "皮革", "thickness": "中等", "temp": [-5, 40], "seasons": ["春", "夏", "秋", "冬"], "tags": ["通勤", "休闲"], "preview": "crossbody" },
+    "托特包": { "group": "bag", "body_part": "bag", "material": "帆布", "thickness": "薄", "temp": [-5, 40], "seasons": ["春", "夏", "秋", "冬"], "tags": ["通勤", "百搭"], "preview": "tote" },
+    "双肩包": { "group": "bag", "body_part": "bag", "material": "帆布", "thickness": "中等", "temp": [-5, 40], "seasons": ["春", "夏", "秋", "冬"], "tags": ["休闲", "通勤"], "preview": "backpack" },
+
+    "围巾": { "group": "accessory", "body_part": "accessory", "material": "针织", "thickness": "厚", "temp": [-5, 15], "seasons": ["秋", "冬"], "tags": ["保暖", "温柔风"], "preview": "scarf" },
+    "帽子": { "group": "accessory", "body_part": "accessory", "material": "棉", "thickness": "薄", "temp": [5, 30], "seasons": ["春", "夏", "秋"], "tags": ["休闲", "防晒"], "preview": "hat" },
+    "项链": { "group": "accessory", "body_part": "accessory", "material": "合金", "thickness": "薄", "temp": [-5, 40], "seasons": ["春", "夏", "秋", "冬"], "tags": ["约会", "精致"], "preview": "necklace" },
+    "耳环": { "group": "accessory", "body_part": "accessory", "material": "合金", "thickness": "薄", "temp": [-5, 40], "seasons": ["春", "夏", "秋", "冬"], "tags": ["约会", "精致"], "preview": "earring" },
+    "腰带": { "group": "accessory", "body_part": "accessory", "material": "皮革", "thickness": "薄", "temp": [-5, 40], "seasons": ["春", "夏", "秋", "冬"], "tags": ["通勤", "显瘦"], "preview": "belt" }
+  },
+  "materials": ["针织", "牛仔", "羽绒", "毛绒", "皮革", "棉", "羊毛", "羊绒", "呢", "雪纺", "真丝", "帆布", "涤纶", "尼龙", "合金", "金属", "其他"],
+  "thicknesses": ["薄", "中等", "厚"],
+  "seasons": ["春", "夏", "秋", "冬"],
+  "default_tags": ["通勤", "温柔风", "叠穿", "休闲", "约会", "运动", "复古", "极简", "保暖", "百搭", "显瘦", "度假", "清凉", "优雅", "精致"]
+}

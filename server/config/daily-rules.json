@@ -1,0 +1,46 @@
+{
+  "levels": [
+    { "key": "best", "name": "贵人色", "alias": "大吉色", "meaning": "当日五行所生", "score": 100 },
+    { "key": "secondary", "name": "次吉色", "alias": "次吉", "meaning": "与当日五行相同", "score": 80 },
+    { "key": "peace", "name": "和平色", "alias": "平和色", "meaning": "克当日五行", "score": 50 },
+    { "key": "consume", "name": "消耗色", "alias": "消耗", "meaning": "生当日五行", "score": 20 },
+    { "key": "avoid", "name": "不宜色", "alias": "杜绝色", "meaning": "当日五行所克", "score": 0 }
+  ],
+  "rules": {
+    "water": {
+      "best": ["wood"],
+      "secondary": ["water"],
+      "peace": ["earth"],
+      "consume": ["metal"],
+      "avoid": ["fire"]
+    },
+    "earth": {
+      "best": ["metal"],
+      "secondary": ["earth"],
+      "peace": ["wood"],
+      "consume": ["fire"],
+      "avoid": ["water"]
+    },
+    "wood": {
+      "best": ["fire"],
+      "secondary": ["wood"],
+      "peace": ["metal"],
+      "consume": ["water"],
+      "avoid": ["earth"]
+    },
+    "fire": {
+      "best": ["earth"],
+      "secondary": ["fire"],
+      "peace": ["water"],
+      "consume": ["wood"],
+      "avoid": ["metal"]
+    },
+    "metal": {
+      "best": ["water"],
+      "secondary": ["metal"],
+      "peace": ["fire"],
+      "consume": ["earth"],
+      "avoid": ["wood"]
+    }
+  }
+}

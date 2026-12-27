@@ -1,0 +1,16 @@
+[
+  { "date": "2026-12-21", "element": "fire" },
+  { "date": "2026-12-22", "element": "fire" },
+  { "date": "2026-12-23", "element": "earth" },
+  { "date": "2026-12-24", "element": "metal" },
+  { "date": "2026-12-25", "element": "metal" },
+  { "date": "2026-12-26", "element": "earth" },
+  { "date": "2026-12-27", "element": "water" },
+  { "date": "2026-12-28", "element": "water" },
+  { "date": "2026-12-29", "element": "earth" },
+  { "date": "2026-12-30", "element": "wood" },
+  { "date": "2026-12-31", "element": "wood" },
+  { "date": "2027-01-01", "element": "earth" },
+  { "date": "2027-01-02", "element": "fire" },
+  { "date": "2027-01-03", "element": "fire" }
+]

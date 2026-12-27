@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="16" fill="#2F4F40"/>
+  <rect x="10" y="10" width="44" height="44" rx="10" fill="none" stroke="#D6B57A" stroke-width="2.5" opacity=".7"/>
+  <text x="32" y="44" text-anchor="middle" font-family="Songti SC, STSong, serif" font-size="36" font-weight="700" fill="#F4EFE5">五</text>
+</svg>
