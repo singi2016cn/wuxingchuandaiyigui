@@ -5289,3 +5289,448 @@ p {
     filter: brightness(1.03);
   }
 }
+
+/* ---------- 大屏桌面（≥1536px，2K / 大尺寸笔记本） ---------- */
+@media (min-width: 1536px) {
+  .app-shell {
+    max-width: 1440px;
+  }
+
+  .page {
+    padding: 0 48px 64px;
+  }
+
+  .app-shell.has-nav .page {
+    padding: 0 48px 64px 148px;
+  }
+
+  .bottom-nav {
+    left: max(26px, calc(50vw - 720px + 28px));
+    width: 92px;
+    max-width: 92px;
+    padding: 16px 10px;
+  }
+
+  .today-content {
+    grid-template-columns: 420px minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .today-side .day-hero__inner {
+    padding: 22px 22px 20px;
+  }
+
+  .day-hero__titles h1 {
+    font-size: 36px;
+  }
+
+  .day-hero__titles h1 em {
+    font-size: 17.5px;
+  }
+
+  .rule-color {
+    font-size: 12.5px;
+  }
+
+  .outfit-card {
+    padding: 20px 20px 15px;
+  }
+
+  .look-strip {
+    overflow-x: visible;
+  }
+
+  .look-tile {
+    flex: 1 1 104px;
+    max-width: 168px;
+  }
+
+  .capture-page {
+    max-width: 1080px;
+  }
+
+  .confirm-page,
+  .detail-page {
+    max-width: 1328px;
+  }
+
+  .confirm-content {
+    grid-template-columns: minmax(0, 440px) minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .confirm-page .confirm-bar,
+  .detail-page .detail-actions {
+    max-width: 1232px;
+  }
+
+  .detail-content {
+    grid-template-columns: minmax(0, 470px) minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .detail-edit {
+    grid-template-columns: 420px minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .profile-layout {
+    grid-template-columns: 400px minmax(0, 1fr);
+    gap: 30px;
+  }
+
+  .dates-page {
+    max-width: 1120px;
+  }
+
+  .closet-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+
+/* ---------- 全高清 / 2K 显示器（≥1920px） ---------- */
+@media (min-width: 1920px) {
+  .page-title {
+    font-size: 32px;
+  }
+
+  .app-shell {
+    max-width: 1680px;
+  }
+
+  .page {
+    padding: 0 56px 72px;
+  }
+
+  .app-shell.has-nav .page {
+    padding: 0 56px 72px 168px;
+  }
+
+  .bottom-nav {
+    left: max(30px, calc(50vw - 840px + 32px));
+    width: 100px;
+    max-width: 100px;
+    padding: 18px 10px;
+    border-radius: 30px;
+  }
+
+  .nav-item {
+    font-size: 12px;
+  }
+
+  .today-content {
+    grid-template-columns: 460px minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .today-side .day-hero__inner {
+    padding: 24px 24px 22px;
+  }
+
+  .day-hero__titles h1 {
+    font-size: 40px;
+  }
+
+  .day-hero__titles h1 em {
+    font-size: 19px;
+  }
+
+  .day-hero__titles p {
+    font-size: 13px;
+  }
+
+  .rules-card {
+    padding: 18px 18px 14px;
+  }
+
+  .rule-row__lead strong {
+    font-size: 14px;
+  }
+
+  .rule-row__lead small {
+    font-size: 10.5px;
+  }
+
+  .rule-color {
+    font-size: 13.5px;
+  }
+
+  .outfit-card {
+    padding: 22px 24px 16px;
+  }
+
+  .look-tile {
+    max-width: 180px;
+  }
+
+  .capture-page {
+    max-width: 1160px;
+  }
+
+  .confirm-page,
+  .detail-page {
+    max-width: 1560px;
+  }
+
+  .confirm-content {
+    grid-template-columns: minmax(0, 480px) minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .confirm-page .confirm-bar,
+  .detail-page .detail-actions {
+    max-width: 1448px;
+  }
+
+  /* 表单卡片两列排布，充分利用宽屏空间 */
+  .confirm-content > .clothing-form,
+  .detail-edit > .clothing-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    align-items: start;
+  }
+
+  .detail-content {
+    grid-template-columns: minmax(0, 500px) minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  .detail-edit {
+    grid-template-columns: 460px minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .profile-layout {
+    grid-template-columns: 420px minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .dates-page {
+    max-width: 1240px;
+  }
+
+  .closet-grid {
+    gap: 20px;
+  }
+}
+
+/* ---------- 超宽 / 4K 显示器（≥2400px） ---------- */
+@media (min-width: 2400px) {
+  .app-shell {
+    max-width: 2040px;
+  }
+
+  .page {
+    padding: 0 64px 84px;
+  }
+
+  .app-shell.has-nav .page {
+    padding: 0 64px 84px 196px;
+  }
+
+  .bottom-nav {
+    left: max(36px, calc(50vw - 1020px + 40px));
+    width: 108px;
+    max-width: 108px;
+    gap: 8px;
+    padding: 20px 10px;
+    border-radius: 32px;
+  }
+
+  .nav-item {
+    font-size: 12.5px;
+    padding: 12px 0 10px;
+  }
+
+  .nav-item__icon {
+    width: 40px;
+    height: 32px;
+  }
+
+  .nav-item--center .nav-item__icon--center {
+    width: 52px;
+    height: 52px;
+  }
+
+  .today-content {
+    grid-template-columns: 500px minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  .today-side .day-hero__inner {
+    padding: 28px 26px 24px;
+  }
+
+  .day-hero__titles h1 {
+    font-size: 44px;
+  }
+
+  .day-hero__titles h1 em {
+    font-size: 21px;
+  }
+
+  .rule-row {
+    padding: 11px 10px;
+  }
+
+  .rule-color {
+    font-size: 14px;
+  }
+
+  .section-heading {
+    font-size: 22px;
+  }
+
+  .outfit-card {
+    padding: 26px 28px 18px;
+    border-radius: 28px;
+  }
+
+  .outfit-card__kicker {
+    font-size: 14px;
+  }
+
+  .scheme-label {
+    padding: 4px 10px;
+    font-size: 12px;
+  }
+
+  .look-tile {
+    max-width: 190px;
+  }
+
+  .look-tile__name {
+    font-size: 13px;
+  }
+
+  .look-tile__meta {
+    font-size: 11.5px;
+  }
+
+  .outfit-reason p {
+    font-size: 13.5px;
+  }
+
+  .capture-page {
+    max-width: 1240px;
+  }
+
+  .confirm-page,
+  .detail-page {
+    max-width: 1880px;
+  }
+
+  .confirm-content {
+    grid-template-columns: minmax(0, 540px) minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  .confirm-page .confirm-bar,
+  .detail-page .detail-actions {
+    max-width: 1752px;
+  }
+
+  .detail-content {
+    grid-template-columns: minmax(0, 560px) minmax(0, 1fr);
+    gap: 44px;
+  }
+
+  .detail-edit {
+    grid-template-columns: 520px minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  .profile-layout {
+    grid-template-columns: 460px minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .dates-page {
+    max-width: 1360px;
+  }
+
+  .closet-grid {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .sheet-panel {
+    width: min(640px, calc(100vw - 64px));
+    max-width: 640px;
+  }
+
+  .sheet-panel--tall {
+    width: min(760px, calc(100vw - 64px));
+    max-width: 760px;
+  }
+
+  .toast-viewport {
+    max-width: 520px;
+  }
+}
+
+/* ---------- 超宽屏 / 4K+（≥2800px） ---------- */
+@media (min-width: 2800px) {
+  .app-shell {
+    max-width: 2320px;
+  }
+
+  .page {
+    padding: 0 72px 92px;
+  }
+
+  .app-shell.has-nav .page {
+    padding: 0 72px 92px 212px;
+  }
+
+  .bottom-nav {
+    left: max(42px, calc(50vw - 1160px + 46px));
+  }
+
+  .today-content {
+    grid-template-columns: 540px minmax(0, 1fr);
+    gap: 44px;
+  }
+
+  .confirm-page,
+  .detail-page {
+    max-width: 2120px;
+  }
+
+  .confirm-content {
+    grid-template-columns: minmax(0, 600px) minmax(0, 1fr);
+  }
+
+  .confirm-page .confirm-bar,
+  .detail-page .detail-actions {
+    max-width: 1976px;
+  }
+
+  .detail-content {
+    grid-template-columns: minmax(0, 640px) minmax(0, 1fr);
+  }
+
+  .detail-edit {
+    grid-template-columns: 580px minmax(0, 1fr);
+  }
+
+  .profile-layout {
+    grid-template-columns: 500px minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  .dates-page {
+    max-width: 1500px;
+  }
+
+  .capture-page {
+    max-width: 1320px;
+  }
+
+  .closet-grid {
+    grid-template-columns: repeat(9, minmax(0, 1fr));
+    gap: 22px;
+  }
+}
