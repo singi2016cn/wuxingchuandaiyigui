@@ -1,3 +1,6 @@
+import { IS_DEMO } from './env';
+import { demoRequest, demoUpload } from './demo';
+
 export class ApiError extends Error {
   status: number;
   constructor(status: number, message: string) {
@@ -7,7 +10,32 @@ export class ApiError extends Error {
   }
 }
 
+async function runDemo<T>(fn: () => Promise<T>): Promise<T> {
+  try {
+    return await fn();
+  } catch (err) {
+    if (err && typeof err === 'object' && 'status' in err) {
+      const e = err as { status?: unknown; message?: unknown };
+      throw new ApiError(Number(e.status) || 500, String(e.message || '请求失败'));
+    }
+    throw err;
+  }
+}
+
 async function request<T>(path: string, options: RequestInit = {}): Promise<T> {
+  if (IS_DEMO) {
+    const method = (options.method || 'GET').toUpperCase();
+    let body: unknown;
+    if (typeof options.body === 'string') {
+      try {
+        body = JSON.parse(options.body);
+      } catch {
+        body = options.body;
+      }
+    }
+    return runDemo(() => demoRequest<T>(method, path, body));
+  }
+
   let res: Response;
   try {
     res = await fetch(path, {
@@ -55,6 +83,9 @@ export const api = {
     return request<T>(path, { method: 'DELETE', body: body !== undefined ? JSON.stringify(body) : undefined });
   },
   upload<T>(path: string, file: File): Promise<T> {
+    if (IS_DEMO) {
+      return runDemo(() => demoUpload<T>(path, file));
+    }
     const form = new FormData();
     form.append('image', file, file.name || 'clothing.jpg');
     return request<T>(path, { method: 'POST', body: form });

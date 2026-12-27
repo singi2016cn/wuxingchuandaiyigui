@@ -264,3 +264,4 @@ export function createWeatherService(db) {
 }
 
 export { normalizeCity };
+export { CITY_COORDS };

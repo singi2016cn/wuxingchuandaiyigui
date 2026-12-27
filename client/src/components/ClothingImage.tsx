@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Shirt } from 'lucide-react';
 import { useApp } from '../context';
+import { IS_DEMO } from '../env';
+import { garmentSvg } from '../../../server/lib/garmentSvg.js';
 import type { ElementCode } from '../types';
 
 interface ClothingImageProps {
@@ -31,6 +33,11 @@ export function ClothingImage({ src, alt, subCategory, mainColor, colorHex, elem
       '#EFE7D7'
     ).replace('#', '');
     const accent = (element ? config.elements[element]?.color : '')?.replace('#', '') || 'C9B79A';
+    if (IS_DEMO) {
+      // 静态演示模式没有服务端接口，直接在浏览器生成衣物插画
+      const svg = garmentSvg({ type: preview, color: resolvedHex, accent });
+      return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+    }
     return `/api/garment-preview?type=${encodeURIComponent(preview)}&color=${resolvedHex}&accent=${accent}`;
   }, [config, subCategory, mainColor, colorHex, element]);
 
